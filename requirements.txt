@@ -1,0 +1,8 @@
+streamlit
+openai
+chromadb
+langchain-community
+pypdf
+pandas
+python-docx
+sentence-transformers
