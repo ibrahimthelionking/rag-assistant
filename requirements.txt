@@ -6,3 +6,4 @@ pypdf
 pandas
 python-docx
 sentence-transformers
+docx2txt
